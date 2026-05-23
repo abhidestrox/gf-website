@@ -1,0 +1,442 @@
+body{
+    margin: 0;
+    padding: 0;
+    background: #090018;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+}
+
+
+
+/* Slide 1 */
+
+.slide1{
+    height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+    text-align: center;
+
+    position: relative;
+}
+
+
+
+/* Neon Heart */
+
+.heart{
+    width: 220px;
+    height: 220px;
+
+    border: 4px solid #ff4fd8;
+
+    border-top: none;
+    border-left: none;
+
+    transform: rotate(45deg);
+
+    position: absolute;
+
+    animation: glow 2s infinite alternate;
+
+    border-radius: 20px;
+}
+
+
+.heart::before,
+.heart::after{
+
+    content: "";
+
+    position: absolute;
+
+    width: 220px;
+    height: 220px;
+
+    border: 4px solid #ff4fd8;
+
+    border-radius: 50%;
+}
+
+
+.heart::before{
+    top: -110px;
+    left: 0;
+}
+
+.heart::after{
+    left: -110px;
+    top: 0;
+}
+
+
+
+@keyframes glow{
+
+    from{
+        box-shadow: 0 0 20px #ff4fd8;
+    }
+
+    to{
+        box-shadow: 0 0 50px #ff4fd8;
+    }
+
+}
+
+
+
+h1{
+    width: 70%;
+
+    z-index: 2;
+
+    font-size: 2.2rem;
+
+    margin-bottom: 10px;
+}
+
+
+p{
+    z-index: 2;
+
+    font-size: 1.2rem;
+
+    color: #ffd6f7;
+}
+
+
+button{
+
+    margin-top: 30px;
+
+    padding: 15px 35px;
+
+    border: none;
+    border-radius: 30px;
+
+    background: #ff4fd8;
+
+    color: white;
+
+    font-size: 1rem;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    z-index: 2;
+}
+
+
+button:hover{
+
+    transform: scale(1.08);
+
+    box-shadow: 0 0 25px #ff4fd8;
+}
+
+
+
+
+/* Slide 2 */
+
+.slide2{
+
+    width: 100%;
+    height: 100vh;
+
+    background: #120021;
+
+    display: none;
+
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+
+    text-align: center;
+}
+
+
+.slide2 h1{
+    font-size: 3rem;
+}
+
+
+.slide2 p{
+
+    font-size: 1.2rem;
+
+    color: #ffd6f7;
+}
+
+
+
+
+/* Puzzle */
+
+.puzzle-container{
+
+    width: 400px;
+    height: 400px;
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+
+    gap: 2px;
+
+    margin-top: 30px;
+}
+
+
+
+.piece{
+
+    background-image: url("images/main.jpg");
+
+    background-size: 400px 400px;
+
+    border: 1px solid #ff4fd8;
+
+    transition: 0.3s;
+
+    cursor: pointer;
+}
+
+
+
+.piece:hover{
+
+    transform: scale(1.03);
+
+    box-shadow: 0 0 15px #ff4fd8;
+}
+
+
+
+/* Row 1 */
+
+.piece1{background-position: 0px 0px;}
+.piece2{background-position: -100px 0px;}
+.piece3{background-position: -200px 0px;}
+.piece4{background-position: -300px 0px;}
+
+
+/* Row 2 */
+
+.piece5{background-position: 0px -100px;}
+.piece6{background-position: -100px -100px;}
+.piece7{background-position: -200px -100px;}
+.piece8{background-position: -300px -100px;}
+
+
+/* Row 3 */
+
+.piece9{background-position: 0px -200px;}
+.piece10{background-position: -100px -200px;}
+.piece11{background-position: -200px -200px;}
+.piece12{background-position: -300px -200px;}
+
+
+/* Row 4 */
+
+.piece13{background-position: 0px -300px;}
+.piece14{background-position: -100px -300px;}
+.piece15{background-position: -200px -300px;}
+.piece16{background-position: -300px -300px;}
+
+
+
+
+/* Slide 3 */
+
+.slide3{
+
+    width: 100%;
+    height: 100vh;
+
+    background: #090018;
+
+    display: none;
+
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+
+    text-align: center;
+}
+
+
+
+/* FINAL SLIDE */
+
+.slide4{
+
+    width: 100%;
+    height: 100vh;
+
+    background: radial-gradient(circle, #1a0033, #090018);
+
+    display: none;
+
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    overflow-y: auto;
+
+    position: relative;
+
+    text-align: center;
+
+    color: white;
+
+    padding: 50px 20px;
+
+    box-sizing: border-box;
+}
+
+
+
+/* Big glowing heart */
+
+.love-heart{
+
+    width: 250px;
+    height: 250px;
+
+    border: 4px solid #ff4fd8;
+
+    border-top: none;
+    border-left: none;
+
+    transform: rotate(45deg);
+
+    position: absolute;
+
+    animation: pulse 2s infinite alternate;
+
+    border-radius: 20px;
+
+    opacity: 0.2;
+}
+
+
+.love-heart::before,
+.love-heart::after{
+
+    content: "";
+
+    position: absolute;
+
+    width: 250px;
+    height: 250px;
+
+    border: 4px solid #ff4fd8;
+
+    border-radius: 50%;
+}
+
+
+.love-heart::before{
+    top: -125px;
+    left: 0;
+}
+
+.love-heart::after{
+    left: -125px;
+    top: 0;
+}
+
+
+
+@keyframes pulse{
+
+    from{
+        box-shadow: 0 0 20px #ff4fd8;
+    }
+
+    to{
+        box-shadow: 0 0 70px #ff4fd8;
+    }
+
+}
+
+
+
+.love-text{
+
+    z-index: 2;
+
+    font-size: 4rem;
+
+    margin-bottom: 20px;
+}
+
+
+
+.love-message{
+
+    z-index: 2;
+
+    font-size: 1.1rem;
+
+    max-width: 800px;
+
+    line-height: 1.8;
+
+    color: #ffd6f7;
+
+    margin-bottom: 40px;
+}
+
+
+
+/* Gallery */
+
+.gallery{
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    gap: 20px;
+
+    z-index: 2;
+}
+
+
+
+.final-image{
+
+    width: 220px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 0 30px #ff4fd8;
+
+    transition: 0.3s;
+}
+
+
+.final-image:hover{
+
+    transform: scale(1.05);
+
+    box-shadow: 0 0 50px #ff4fd8;
+}
